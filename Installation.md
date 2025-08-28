@@ -1,4 +1,4 @@
-## Module Upload
+## Upload files
 
 The Process of module installation is quite simple. You will need server access (SSH/FTP)
 
@@ -6,7 +6,11 @@ The Process of module installation is quite simple. You will need server access 
 2. Extract the ZIP files locally
 3. Transfer the "modules" folder to the WHMCS root directory.
 
-## Module Installation
+## System compatibility check
+
+sdf
+
+## Vendor & API setup
 4. Go to ‘Setup’ → ‘Addon Modules’.
 5. Find the addon ‘SSLCENTER WHMCS’ on the list and activate it.
 
@@ -17,6 +21,6 @@ The Process of module installation is quite simple. You will need server access 
 7. If everything has been configured correctly, the addon should be now accessible
 from the ‘Addons’ tab.
 
-## Module Setup
+## Product Import
 1. STEP 1
 2. STEP 2
