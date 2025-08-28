@@ -1,5 +1,3 @@
 ## Wiki Navigation
-* Addon Setup
-  * [Installation](https://github.com/gogetssl/whmcs-addon/wiki/Installation)
-  * [API Configuration](https://github.com/gogetssl/whmcs-addon/wiki/API-Configuration)
-  * [Addon Feature Setup](https://github.com/gogetssl/whmcs-addon/wiki/Addon-Feature-setup)
+* Module Manuals
+  * [Installation](https://github.com/gogetssl/tss-ggs-module/wiki/Installation)
