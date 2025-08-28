@@ -1,3 +1,3 @@
 ## Wiki Navigation
-* Module Manuals
-  * [Installation](https://github.com/gogetssl/tss-ggs-module/wiki/Installation)
+* Module Installation
+  * [File upload](https://github.com/gogetssl/tss-ggs-module/wiki/Installation)
