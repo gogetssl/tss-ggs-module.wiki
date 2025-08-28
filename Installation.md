@@ -1,4 +1,4 @@
-## Module Installation
+## Module upload
 
 The Process of module installation is quite simple. You will need server access (SSH/FTP)
 
@@ -14,3 +14,7 @@ The Process of module installation is quite simple. You will need server access 
 ![alt text](https://my.gogetssl.com/assets/img/whmcs_installation_02.jpg "WHMCS SSL Addon Installation 2")
 7. If everything has been configured correctly, the addon should be now accessible
 from the ‘Addons’ tab.
+
+## Module Installation
+1. STEP 1
+2. STEP 2
